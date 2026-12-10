@@ -94,7 +94,7 @@ chore/1-project-init
 | `FEAT` | `feat` | 신규 기능 추가 |
 | `FIX` | `fix` | 버그 및 오류 수정 |
 | `REFACTOR` | `refactor` | 기능 변경 없는 코드 구조 및 품질 개선 |
-| `DESIGN` | `design` | UI 및 스타일 변경 |
+| `STYLE` | `style` | UI 및 스타일 변경 |
 | `DOCS` | `docs` | 문서 작성 및 수정 |
 | `TEST` | `test` | 테스트 코드 작성 및 수정 |
 | `CHORE` | `chore` | 기타 설정 및 유지보수 작업 |
