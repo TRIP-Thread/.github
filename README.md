@@ -6,8 +6,8 @@ TRIP THREAD 프로젝트의 공통 협업 환경 및 GitHub 설정을 관리하�
 
 | Repository | Description |
 | --- | --- |
-| TRIP-THREAD-FE | 프론트엔드 |
-| TRIP-THREAD-BE | 백엔드 |
+| main-client | 프론트엔드 |
+| main-server | 백엔드 |
 | .github | 공통 협업 환경 및 템플릿 관리 |
 
 ## GitHub 환경 설정 현황
