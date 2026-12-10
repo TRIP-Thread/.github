@@ -12,7 +12,7 @@ FE 및 BE 저장소에 동일하게 적용합니다.
 | `feat/*` | 신규 기능 개발 |
 | `fix/*` | 오류 수정 |
 | `refactor/*` | 코드 구조 및 품질 개선 |
-| `design/*` | UI 및 스타일 변경 |
+| `style/*` | UI 및 스타일 변경 |
 | `docs/*` | 문서 작성 및 수정 |
 | `test/*` | 테스트 코드 작성 및 수정 |
 | `chore/*` | 환경 설정 및 기타 작업 |
@@ -45,7 +45,7 @@ FE 및 BE 저장소에 동일하게 적용합니다.
 feat/12-websocket-connection
 fix/15-duplicate-message
 refactor/18-chat-service
-design/20-feed-layout
+style/20-feed-layout
 chore/1-project-init
 ```
 
