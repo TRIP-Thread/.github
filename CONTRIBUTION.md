@@ -260,7 +260,7 @@ AI 기반 코드 리뷰를 활용합니다.
 | 항목 | 상태 | 핵심 요약 | 상세 문서 (`docs`) |
 | --- | :---: | --- | --- |
 | 프로젝트 폴더 및 패키지 구조 | BE 확정 / FE 검토 중 | BE 도메인형(`com.tripthread.{global, domain}` · `trip` 통일), FE 도메인별 `views`/`components`/`api` 분리 | [project-structure.md](https://github.com/TRIP-Thread/docs/blob/main/conventions/project-structure.md) |
-| Backend Coding Convention | 확정 | Java 21 · Spring Boot 3.5 · Maven(`mvnw`) · MyBatis, Service 인터페이스 분리, HTTP DTO `record` + 모델 명시적 Lombok(`@Data` 금지), `#{}` 바인딩·외부 API 트랜잭션 분리 | [backend-convention.md](https://github.com/TRIP-Thread/docs/blob/main/conventions/backend-convention.md) |
+| Backend Coding Convention | 확정 | Java 21 · Spring Boot 4.2.0 · Maven(`mvnw`) · MyBatis 4.1.0, Service 인터페이스 분리, HTTP DTO `record` + 모델 명시적 Lombok(`@Data` 금지), `#{}` 바인딩·외부 API 트랜잭션 분리 | [backend-convention.md](https://github.com/TRIP-Thread/docs/blob/main/conventions/backend-convention.md) |
 | Frontend Coding Convention | 초안 *(유진 컨펌 예정)* | Vue 3 · Vite · JavaScript · `<script setup>` · Pinia · Axios 단일 인스턴스 · ESLint/Prettier *(CSS 도구·세미콜론 최종 확인 예정)* | [frontend-convention.md](https://github.com/TRIP-Thread/docs/blob/main/conventions/frontend-convention.md) |
 | API & DTO Convention | 확정 | `/api/v1/{복수명사}`, `ApiResponse<T>`(삭제 포함 `200 OK`), 오프셋(`page=0`)/커서(채팅) 페이징, JWT Access + `HttpOnly` Refresh 쿠키, `multipart/form-data` 단일 업로드, 2인 도메인 계약 | [api-convention.md](https://github.com/TRIP-Thread/docs/blob/main/conventions/api-convention.md) |
 | 예외 처리 및 에러 코드 | 확정 | 평탄한 `ErrorResponse(success, code, message, errors, details, timestamp)`, `ErrorCode`·`BusinessException`·`GlobalExceptionHandler` + Security 401/403 통일, `{도메인}_{원인}` 에러 코드 | [error-handling.md](https://github.com/TRIP-Thread/docs/blob/main/conventions/error-handling.md) |
