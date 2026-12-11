@@ -253,16 +253,16 @@ AI 기반 코드 리뷰를 활용합니다.
 - 환경변수 및 민감 정보가 포함된 파일은 .gitignore에 등록합니다.
 - PR 생성 전 불필요한 디버깅 로그와 테스트 데이터를 확인합니다.
 
-## 8. TBD
+## 8. Development Conventions & Guidelines
 
-다음 항목은 팀 내 협의 이후 확정하고 본 문서에 반영합니다.
+상세 개발 컨벤션과 아키텍처·API·리뷰·CI 기준은 이중 관리를 방지하기 위해 **`TRIP-Thread/docs` 저장소 (`conventions/`)**를 단일 원본(SSOT)으로 관리합니다.
 
-- [ ] Frontend Coding Convention
-- [ ] Backend Coding Convention
-- [ ] 프로젝트 폴더 및 패키지 구조
-- [ ] API Convention
-- [ ] DTO 및 공통 응답 형식
-- [ ] 예외 처리 및 에러 코드 Convention
-- [ ] FE CodeRabbit Review Guidelines
-- [ ] BE CodeRabbit Review Guidelines
-- [ ] CI/CD 설정 및 테스트 범위
+| 항목 | 상태 | 핵심 요약 | 상세 문서 (`docs`) |
+| --- | :---: | --- | --- |
+| 프로젝트 폴더 및 패키지 구조 | BE 확정 / FE 검토 중 | BE 도메인형(`com.tripthread.{global, domain}` · `trip` 통일), FE 도메인별 `views`/`components`/`api` 분리 | [project-structure.md](https://github.com/TRIP-Thread/docs/blob/main/conventions/project-structure.md) |
+| Backend Coding Convention | 확정 | Java 21 · Spring Boot 3.5 · Maven(`mvnw`) · MyBatis, Service 인터페이스 분리, HTTP DTO `record` + 모델 명시적 Lombok(`@Data` 금지), `#{}` 바인딩·외부 API 트랜잭션 분리 | [backend-convention.md](https://github.com/TRIP-Thread/docs/blob/main/conventions/backend-convention.md) |
+| Frontend Coding Convention | 초안 *(유진 컨펌 예정)* | Vue 3 · Vite · JavaScript · `<script setup>` · Pinia · Axios 단일 인스턴스 · ESLint/Prettier *(CSS 도구·세미콜론 최종 확인 예정)* | [frontend-convention.md](https://github.com/TRIP-Thread/docs/blob/main/conventions/frontend-convention.md) |
+| API & DTO Convention | 확정 | `/api/v1/{복수명사}`, `ApiResponse<T>`(삭제 포함 `200 OK`), 오프셋(`page=0`)/커서(채팅) 페이징, JWT Access + `HttpOnly` Refresh 쿠키, `multipart/form-data` 단일 업로드, 2인 도메인 계약 | [api-convention.md](https://github.com/TRIP-Thread/docs/blob/main/conventions/api-convention.md) |
+| 예외 처리 및 에러 코드 | 확정 | 평탄한 `ErrorResponse(success, code, message, errors, details, timestamp)`, `ErrorCode`·`BusinessException`·`GlobalExceptionHandler` + Security 401/403 통일, `{도메인}_{원인}` 에러 코드 | [error-handling.md](https://github.com/TRIP-Thread/docs/blob/main/conventions/error-handling.md) |
+| FE/BE CodeRabbit 리뷰 기준 | BE 확정 / FE 검토 중 | 한국어(`ko-KR`) + `chill` 프로필, 계층·보안·MyBatis·트랜잭션·낙관적 락 중심 `path_instructions` (각 레포 `.coderabbit.yaml` 적용) | [coderabbit-ci-test.md](https://github.com/TRIP-Thread/docs/blob/main/conventions/coderabbit-ci-test.md) |
+| CI/CD 및 테스트 범위 | CI 확정 / CD 추후 | PR 시 BE `./mvnw test` · FE `npm run build` 자동 검증, 핵심 비즈니스 불변식 단위·슬라이스 테스트 중심 + 12/19~20 통합 시나리오(`TC-01~53`) | [coderabbit-ci-test.md](https://github.com/TRIP-Thread/docs/blob/main/conventions/coderabbit-ci-test.md) |
