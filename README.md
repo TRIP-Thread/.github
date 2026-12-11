@@ -60,4 +60,4 @@ AI 리뷰는 개발자 리뷰를 보조하는 목적으로 사용합니다.
 ## 협업 가이드
 
 브랜치 전략, PR 병합 방식 및 개발 프로세스는
-[CONTRIBUTING.md](./CONTRIBUTING.md)를 참고해 주세요.
+[CONTRIBUTION.md](./CONTRIBUTION.md)를 참고해 주세요.
