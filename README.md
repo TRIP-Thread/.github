@@ -8,6 +8,8 @@ TRIP THREAD 프로젝트의 공통 협업 환경 및 GitHub 설정을 관리하�
 | --- | --- |
 | main-client | 프론트엔드 |
 | main-server | 백엔드 |
+| plan | 기획서, 요구사항·정책 명세, WBS 및 프로토타입 |
+| docs | ERD, API 명세, 개발 컨벤션 및 최종 산출물 |
 | .github | 공통 협업 환경 및 템플릿 관리 |
 
 ## GitHub 환경 설정 현황

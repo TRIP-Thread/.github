@@ -84,7 +84,7 @@ chore/1-project-init
 ```text
 [FEAT] #12 실시간 채팅 기능 구현
 [FIX] #15 채팅 메시지 중복 수신 오류 수정
-[DESIGN] #20 피드 상세 화면 UI 구현
+[STYLE] #20 피드 상세 화면 UI 구현
 ```
 
 ### 2.4. Type
