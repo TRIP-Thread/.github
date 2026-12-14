@@ -21,9 +21,9 @@ TRIP THREAD 프로젝트의 공통 협업 환경 및 GitHub 설정을 관리하�
 - [x] main / develop 브랜치 생성
 - [x] PR Merge 방식 설정
 - [x] CodeRabbit 연동 및 동작 확인
-- [x] 개발 및 커밋 컨벤션 확정 *(FE 세부 항목 유진 최종 확인 예정)*
-- [x] FE/BE별 AI 코드 리뷰 기준 확정 *(초기 환경 세팅 시 `.coderabbit.yaml` 반영 예정)*
-- [ ] CI 환경 구축 *(초기 환경 세팅 시 `ci.yml` 반영 예정)*
+- [x] 개발 및 커밋 컨벤션 확정 *(BE/FE 확정 완료 · `docs/conventions/`)*
+- [x] FE/BE별 AI 코드 리뷰 기준 확정 및 `.coderabbit.yaml` 반영 *(`main-server#4`, `main-client#4`)*
+- [x] CI 환경 구축 *(`main-server` Backend CI · `main-client` Frontend CI 반영 완료)*
 
 ## 공통 템플릿
 
@@ -57,7 +57,7 @@ PR 생성 시 AI 코드 리뷰를 활용하며,
 - `@coderabbitai full review`
 
 AI 리뷰는 개발자 리뷰를 보조하는 목적으로 사용합니다.
-세부 리뷰 기준은 개발 컨벤션 확정 이후 설정할 예정입니다.
+세부 리뷰 기준은 각 저장소의 `.coderabbit.yaml`과 `docs` 저장소의 `conventions/coderabbit-ci-test.md`에서 관리합니다.
 
 ## 협업 가이드
 
